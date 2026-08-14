@@ -40,7 +40,7 @@ bun sync --push        # publish your edits and redeploy
 
 **[Importing data](importing).** `import` for Shodan JSON, YouTube, MJPEG, and HLS, the `osiris` re-ingest, and the rate-limit controls.
 
-**[Curation](curation).** Blacklist, remove, pin a card image, tag, feature, geolocate, and purge.
+**[Curation](curation).** Blacklist by IP, host, or image hash, remove, pin a card image, tag, feature, super-feature, geolocate, and purge.
 
 **[Fingerprinting](fingerprinting).** Deriving each camera's make and model from its banner.
 
@@ -67,12 +67,12 @@ bun sync --push        # publish your edits and redeploy
 | `bun preflight` | CI credit precheck; spends nothing | [Scraping](scraping#preflight) |
 | `bun import` | Ingest a non-scraped source (`--shodan` / `--youtube` / `--mjpeg` / `--hls`) | [Importing](importing) |
 | `bun run osiris` | Re-ingest the Osiris feed dump | [Importing](importing#osiris) |
-| `bun blacklist` / `bun unblacklist` | Drop a host for good, or reverse it | [Curation](curation#blacklist) |
-| `bun remove` | Delete an entry without blacklisting it | [Curation](curation#remove) |
+| `bun blacklist` / `bun unblacklist` | Block an IP, host, or image hash for good, or reverse it | [Curation](curation#blacklist) |
+| `bun remove` | Delete a cam, stream, feed, or image without blacklisting it | [Curation](curation#remove) |
 | `bun reorder` | Pin a host's card image to one port | [Curation](curation#reorder) |
 | `bun tag` / `bun untag` | Attach or remove a tag | [Curation](curation#tag) |
 | `bun feature` / `bun unfeature` | Add or remove a homepage featured pin | [Curation](curation#feature) |
-| `bun superfeature` | Group feeds into a one-off event banner | [Curation](curation#superfeature) |
+| `bun superfeature` / `bun unsuperfeature` | Group feeds into a one-off event banner, or take a finished one down | [Curation](curation#superfeature) |
 | `bun geo` | Set a YouTube stream's map coordinates | [Curation](curation#geo) |
 | `bun purge` | Drop stored RDP/VNC rows | [Curation](curation#purge) |
 | `bun fingerprint` | Backfill camera make and model labels | [Fingerprinting](fingerprinting) |
