@@ -74,7 +74,7 @@ bun sync --push        # publish your edits and redeploy
 | `bun feature` / `bun unfeature` | Add or remove a homepage featured pin | [Curation](curation#feature) |
 | `bun superfeature` / `bun unsuperfeature` | Group feeds into a one-off event banner, or take a finished one down | [Curation](curation#superfeature) |
 | `bun geo` | Set a YouTube stream's map coordinates | [Curation](curation#geo) |
-| `bun purge` | Drop stored RDP/VNC rows | [Curation](curation#purge) |
+| `bun purge` | Drop stored rows the ingest guards now refuse (RDP/VNC, GIF screenshots, decoy banners) | [Curation](curation#purge) |
 | `bun fingerprint` | Backfill camera make and model labels | [Fingerprinting](fingerprinting) |
 | `bun sync` | Pull, push, or merge with the `db-store` release | [Database](database#sync) |
 | `bun merge` | Merge new cams from one database into another | [Database](database#merge) |
